@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #F8FAFC;
+    --ink: #0F172A;
+    --accent: #0EA5E9;
+    --accent-soft: #E0F2FE;
+    --border: #E2E8F0;
+    --card-bg: #FFFFFF;
+  }
+
+  html {
+    font-size: 17px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-family: 'Vazirmatn', 'B Nazanin', Tahoma, sans-serif;
+  }
+
+  body, button, input, select, textarea, *, ::before, ::after {
+    font-family: 'Vazirmatn', 'B Nazanin', Tahoma, system-ui, sans-serif;
+  }
+
+  .pattern-bg {
+    background-image: radial-gradient(var(--accent-soft) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  input, select, textarea, button {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 640px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+@media print {
+  html {
+    font-size: 14px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+}
